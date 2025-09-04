@@ -2,6 +2,7 @@
     --bg-color: #f4f4f4;
     --text-color: #333;
     --header-bg: #003366;
+    --text: #003366;
     --nav-bg: #00509e;
     --section-bg:white;
     --header-text: white;
@@ -16,6 +17,7 @@
     [data-theme="dark"] {
     --bg-color: #1a1a1a;
     --text-color: #e6e6e6;
+    --text: #e6e6e6;
     --header-bg: #0d1b2a;
     --header-text: #e0e1dd;
     --nav-bg: #1b263b;
@@ -26,50 +28,50 @@
     --accent-color: #5e84ad;
 }
     
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: var(--bg-color);
-      color: var(--text-color);
-    }
-    header {
-      background-color: var(--header-bg);
-      color: var(--header-text);
-      padding: 20px;
-      text-align: center;
-    }
-    h1 {
-      margin: 0;
-      font-size: 28px;
-    }
-    nav {
-      background-color: var(--nav-bg);
-      display: flex;
-      justify-content: center;
-      padding: 10px;
-    }
-    nav a {
-      color: var(--header-text);
-      margin: 0 15px;
-      text-decoration: none;
-      font-weight: bold;
-    }
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+header {
+    background-color: var(--header-bg);
+    color: var(--header-text);
+    padding: 20px;
+    text-align: center;
+}
+h1 {
+    margin: 0;
+    font-size: 28px;
+}
+nav {
+    background-color: var(--nav-bg);
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+nav a {
+    color: var(--header-text);
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
 nav a:hover {
     text-decoration: underline;
 }
-    section {
-      max-width: 900px;
-      margin: 30px auto;
-      padding: 20px;
-      background: var(--section-bg);
-      border-radius: 10px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-    }
+section {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background: var(--section-bg);
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
 h2 {
     border-bottom: 2px solid var(--nav-bg);
     padding-bottom: 5px;
-    color: var(--header-text);
+    color: var(--text);
 }
 ul, ol {
     line-height: 1.6;
@@ -154,7 +156,7 @@ footer {
 }
 
 .faq-question:hover {
-    background: #e9ecef;
+    background: #7d7d7d;
 }
 
 .faq-answer {
@@ -228,14 +230,6 @@ footer {
 .form-buttons button[type="button"] {
     background: #95a5a6;
     color: white;
-}
-
-/* Тёмная тема */
-body.dark-theme #feedback-form input,
-body.dark-theme #feedback-form textarea {
-    background: #3c3c3c;
-    color: white;
-    border-color: #5a5a5a;
 }
 
 /* Виджет статуса систем */
@@ -343,21 +337,6 @@ body.dark-theme #feedback-form textarea {
     text-align: center;
     color: #7f8c8d;
     font-size: 0.9rem;
-}
-
-/* Тёмная тема */
-body.dark-theme .status-widget {
-    background: #2c2c2c;
-    border-color: #414a4c;
-}
-
-body.dark-theme .status-item {
-    background: #3c3c3c;
-    border-color: #5a5a5a;
-}
-
-body.dark-theme .status-value {
-    color: #bdc3c7;
 }
 
 /* Стили для страницы генератора паролей */
@@ -491,20 +470,6 @@ body.dark-theme .status-value {
   cursor: pointer;
 }
 
-/* Тёмная тема для новых элементов */
-body.dark-theme .password-tips,
-body.dark-theme .calendar-item,
-body.dark-theme .calendar-subscribe {
-  background: #3c3c3c;
-  border-color: #5a5a5a;
-}
-
-body.dark-theme .filter-btn {
-  background: #3c3c3c;
-  border-color: #5a5a5a;
-  color: #e6e6e6;
-}
-
 /* Генератор паролей */
 .password-generator-section {
     background: var(--section-bg);
@@ -619,17 +584,6 @@ body.dark-theme .filter-btn {
 .strength-weak { background: #e74c3c; color: white; }
 .strength-medium { background: #f39c12; color: white; }
 .strength-strong { background: #27ae60; color: white; }
-
-/* Тёмная тема */
-body.dark-theme .password-display,
-body.dark-theme .password-options {
-    background: #3c3c3c;
-    border-color: #5a5a5a;
-}
-
-body.dark-theme #generated-password {
-    color: #e6e6e6;
-}
 
 /* Красная кнопка SOS */
 .sos-button {
@@ -769,31 +723,6 @@ body.dark-theme #generated-password {
 
 .sos-cancel:hover {
     background: #7f8c8d;
-}
-
-/* Тёмная тема для SOS */
-body.dark-theme .sos-modal-content {
-    background: #2c3e50;
-    border-color: #e74c3c;
-}
-
-body.dark-theme .sos-modal-content h3 {
-    color: #e74c3c;
-}
-
-body.dark-theme .sos-modal-content p {
-    color: #bdc3c7;
-}
-
-body.dark-theme #sos-form textarea,
-body.dark-theme .sos-urgency select {
-    background: #34495e;
-    color: white;
-    border-color: #4a5568;
-}
-
-body.dark-theme .sos-urgency label {
-    color: #ecf0f1;
 }
 
 #up {
