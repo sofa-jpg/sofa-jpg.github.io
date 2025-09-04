@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT-помощь сотрудникам</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>IT-помощь для сотрудников</h1>
+    <p>Инструкции, ответы на вопросы и правила безопасной работы</p>
+  </header>
+
+  <nav>
+    <a href="instructions.html">Инструкции</a>
+    <a href="faq.html">FAQ</a>
+    <a href="security.html">Безопасность</a>
+    <a href="password-generator.html">Генератор паролей</a>
+    <a href="anti-calendar.html">IT-Календарь</a>
+  </nav>
+
+  <div class="search-container">
+    <input type="text" id="search-input" placeholder="Поиск по сайту...">
+    <button id="search-button">Найти</button>
+  </div>
+
+  <section style="display: flex; justify-content: center;">
+    <button id="sos-button" class="sos-button" title="Экстренная помощь">SOS</button> 
+    </section>
+        <div id="sos-modal">
+            <div class="sos-modal-content">
+                <h3>🚨 Экстренная IT-помощь</h3>
+                <p>Опишите вашу проблему как можно подробнее:</p>
+                
+                <form id="sos-form">
+                    <textarea placeholder="Например: не работает компьютер, не могу войти в систему, пропал интернет и т.д." rows="5" required></textarea>
+                    
+                    <div class="sos-urgency">
+                        <label>Срочность:</label>
+                        <select>
+                            <option value="critical">Критическая (всё не работает)</option>
+                            <option value="high">Высокая (не могу работать)</option>
+                            <option value="medium">Средняя (мешает работе)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="sos-buttons">
+                        <button type="submit" class="sos-submit">Отправить SOS</button>
+                        <button type="button" class="sos-cancel">Отмена</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+ 
+
+  <footer>
+    <p>© 2025 Компания по электрическим линиям | IT-памятка</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

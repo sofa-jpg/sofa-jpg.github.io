@@ -1,13 +1,41 @@
+    :root {
+    --bg-color: #f4f4f4;
+    --text-color: #333;
+    --header-bg: #003366;
+    --nav-bg: #00509e;
+    --section-bg:white;
+    --header-text: white;
+    --border-color: #ddd;    
+    --accent-color: #3498db;
+    --error-color: #e74c3c;
+    --success-color: #2ecc71;
+    --font-main: 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+
+/* Тёмная тема */
+    [data-theme="dark"] {
+    --bg-color: #1a1a1a;
+    --text-color: #e6e6e6;
+    --header-bg: #0d1b2a;
+    --header-text: #e0e1dd;
+    --nav-bg: #1b263b;
+    --nav-text: #778da9;
+    --nav-hover: #e0e1dd;
+    --section-bg: #2c2c2c;
+    --border-color: #414a4c;
+    --accent-color: #5e84ad;
+}
+    
     body {
       font-family: Arial, sans-serif;
       margin: 0;
       padding: 0;
-      background-color: #f5f7fa;
-      color: #333;
+      background-color: var(--bg-color);
+      color: var(--text-color);
     }
     header {
-      background-color: #003366;
-      color: white;
+      background-color: var(--header-bg);
+      color: var(--header-text);
       padding: 20px;
       text-align: center;
     }
@@ -16,50 +44,768 @@
       font-size: 28px;
     }
     nav {
-      background-color: #00509e;
+      background-color: var(--nav-bg);
       display: flex;
       justify-content: center;
       padding: 10px;
     }
     nav a {
-      color: white;
+      color: var(--header-text);
       margin: 0 15px;
       text-decoration: none;
       font-weight: bold;
     }
-    nav a:hover {
-      text-decoration: underline;
-    }
+nav a:hover {
+    text-decoration: underline;
+}
     section {
       max-width: 900px;
       margin: 30px auto;
       padding: 20px;
-      background: white;
+      background: var(--section-bg);
       border-radius: 10px;
       box-shadow: 0 2px 6px rgba(0,0,0,0.1);
     }
-    h2 {
-      border-bottom: 2px solid #00509e;
-      padding-bottom: 5px;
-      color: #003366;
-    }
-    ul, ol {
-      line-height: 1.6;
-    }
-    .faq-item {
-      margin-bottom: 15px;
-    }
-    .faq-item strong {
-      display: block;
-      margin-bottom: 5px;
-    }
-    footer {
-      text-align: center;
-      padding: 15px;
-      background: #003366;
-      color: white;
-      margin-top: 30px;
-    }
-    .faq-item p {
-    margin-left: 15px;
-    }
+h2 {
+    border-bottom: 2px solid var(--nav-bg);
+    padding-bottom: 5px;
+    color: var(--header-text);
+}
+ul, ol {
+    line-height: 1.6;
+}
+.faq-item {
+    margin-bottom: 15px;
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    background: var(--header-bg);
+    color: var(--header-text);
+}
+
+/* Стили для поиска */
+.search-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+#search-input {
+    background-color: var(--bg-color);
+    padding: 0.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: 4px 0 0 4px;
+    width: 250px;
+    font-size: 16px;
+}
+
+#search-button {
+  padding: 5px 15px;
+  background-color: var(--accent-color);
+  color: var(--header-text);
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#search-button:hover {
+  background-color: #2980b9;
+}
+
+/* Стили для кнопок копирования */
+.copy-btn {
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 0.5rem;
+    font-size: 0.8rem;
+    transition: background-color 0.2s ease;
+}
+
+.copy-btn:hover {
+    background: #2980b9;
+    transform: translateY(-1px);
+}
+
+.copy-btn:active {
+    transform: translateY(0);
+}
+
+/* Стили для аккордеона */
+.faq-accordion {
+    margin-bottom: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+.faq-question {
+    padding: 15px;
+    background: var(--bg-color);
+    cursor: pointer;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-question:hover {
+    background: #e9ecef;
+}
+
+.faq-answer {
+    padding: 0 15px;
+    max-height: 0;
+    overflow: hidden;
+    transition: padding 0.3s ease;
+}
+
+.faq-answer.open {
+    padding: 15px;
+    max-height: 500px;
+}
+
+/* Секция обратной связи */
+.feedback-section {
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background: var(--section-bg);
+    border-radius: 8px;
+    max-width: 800px;
+}
+
+.feedback-section h3 {
+    color: var(--text-color);
+    margin-top: 0;
+}
+
+/* Форма */
+#feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+#feedback-form input,
+#feedback-form textarea {
+    background-color: var(--bg-color);
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+#feedback-form textarea {
+    min-height: 100px;
+}
+
+/* Кнопки формы */
+.form-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-start;
+}
+
+.form-buttons button {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.form-buttons button[type="submit"] {
+    background: var(--accent-color);
+    color: white;
+}
+
+.form-buttons button[type="button"] {
+    background: #95a5a6;
+    color: white;
+}
+
+/* Тёмная тема */
+body.dark-theme #feedback-form input,
+body.dark-theme #feedback-form textarea {
+    background: #3c3c3c;
+    color: white;
+    border-color: #5a5a5a;
+}
+
+/* Виджет статуса систем */
+.status-widget {
+    background: var(--section-bg);
+    padding: 1.5rem;
+    margin: 1rem auto;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    max-width: 1200px;
+}
+
+.status-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.status-header h3 {
+    margin: 0;
+    color: var(--text-color);
+}
+
+.status-refresh {
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: transform 0.2s ease;
+}
+
+.status-refresh:hover {
+    transform: rotate(90deg);
+}
+
+.status-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+.status-item {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    background: var(--bg-color);
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    position: relative;
+}
+
+.status-indicator {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    margin-right: 0.75rem;
+    flex-shrink: 0;
+}
+
+.status-item > div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.status-name {
+    flex-grow: 1;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.status-value {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.status-operational { background: #27ae60; }
+.status-warning { background: #f39c12; }
+.status-down { background: #e74c3c; }
+
+.status-report {
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+    background: transparent;
+    color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: all 0.2s ease;
+}
+
+.status-report:hover {
+    background: var(--accent-color);
+    color: white;
+}
+
+.status-footer {
+    margin-top: 1rem;
+    text-align: center;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
+
+/* Тёмная тема */
+body.dark-theme .status-widget {
+    background: #2c2c2c;
+    border-color: #414a4c;
+}
+
+body.dark-theme .status-item {
+    background: #3c3c3c;
+    border-color: #5a5a5a;
+}
+
+body.dark-theme .status-value {
+    color: #bdc3c7;
+}
+
+/* Стили для страницы генератора паролей */
+.password-tips {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: var(--bg-color);
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+.password-tips h3 {
+  margin-top: 0;
+  color: var(--text-color);
+}
+
+.password-tips ul {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.password-tips li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+/* Стили для IT-Календаря */
+.calendar-section {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.calendar-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+
+.filter-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border-color);
+  background: var(--bg-color);
+  color: var(--text-color);
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--accent-color);
+  color: white;
+  border-color: var(--accent-color);
+}
+
+.calendar-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.calendar-item {
+  padding: 1.5rem;
+  background: var(--section-bg);
+  border-radius: 10px;
+  border-left: 4px solid var(--accent-color);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.calendar-date {
+  font-weight: bold;
+  color: var(--accent-color);
+  margin-bottom: 0.5rem;
+}
+
+.calendar-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: var(--text-color);
+}
+
+.calendar-description {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.calendar-impact {
+  font-size: 0.9rem;
+  color: #7f8c8d;
+  font-style: italic;
+}
+
+.calendar-subscribe {
+  margin-top: 3rem;
+  padding: 2rem;
+  background: var(--bg-color);
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid var(--border-color);
+}
+
+.calendar-subscribe h3 {
+  margin-top: 0;
+  color: var(--text-color);
+}
+
+.subscribe-form {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.subscribe-form input {
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  min-width: 250px;
+}
+
+.subscribe-form button {
+  padding: 0.75rem 1.5rem;
+  background: var(--accent-color);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Тёмная тема для новых элементов */
+body.dark-theme .password-tips,
+body.dark-theme .calendar-item,
+body.dark-theme .calendar-subscribe {
+  background: #3c3c3c;
+  border-color: #5a5a5a;
+}
+
+body.dark-theme .filter-btn {
+  background: #3c3c3c;
+  border-color: #5a5a5a;
+  color: #e6e6e6;
+}
+
+/* Генератор паролей */
+.password-generator-section {
+    background: var(--section-bg);
+    padding: 2rem;
+    margin: 2rem auto;
+    border-radius: 10px;
+    max-width: 800px;
+    text-align: center;
+}
+
+.password-generator {
+    margin-top: 1.5rem;
+}
+
+.password-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: var(--bg-color);
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    font-family: 'Courier New', monospace;
+    font-size: 1.2rem;
+    min-height: 60px;
+}
+
+#generated-password {
+    flex-grow: 1;
+    text-align: center;
+    word-break: break-all;
+    color: var(--text-color);
+}
+
+#copy-password {
+    padding: 0.5rem;
+    font-size: 1.2rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.2s ease;
+}
+
+#copy-password:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.password-options {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: var(--bg-color);
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.password-options label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.password-options input[type="range"] {
+    flex-grow: 1;
+    margin: 0 0.5rem;
+}
+
+.generate-button {
+    padding: 1rem 2rem;
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-bottom: 1rem;
+}
+
+.generate-button:hover {
+    background: #2980b9;
+    transform: translateY(-2px);
+}
+
+.generate-button:active {
+    transform: translateY(0);
+}
+
+.password-strength {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: #7f8c8d;
+}
+
+#strength-value {
+    font-weight: bold;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+}
+
+.strength-weak { background: #e74c3c; color: white; }
+.strength-medium { background: #f39c12; color: white; }
+.strength-strong { background: #27ae60; color: white; }
+
+/* Тёмная тема */
+body.dark-theme .password-display,
+body.dark-theme .password-options {
+    background: #3c3c3c;
+    border-color: #5a5a5a;
+}
+
+body.dark-theme #generated-password {
+    color: #e6e6e6;
+}
+
+/* Красная кнопка SOS */
+.sos-button {
+    margin: 50px;
+    width: 600px;
+    height: 600px;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 150px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 40px 150px rgba(231, 76, 60, 0.4);
+    z-index: 1000;
+    animation: sos-pulse 2s infinite;
+    transition: all 0.3s ease;
+}
+
+.sos-button:hover {
+    background: #c0392b;
+    transform: scale(1.1);
+    animation: none;
+}
+
+@keyframes sos-pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Модальное окно SOS */
+#sos-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.sos-modal-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border: 3px solid #e74c3c;
+}
+
+.sos-modal-content h3 {
+    color: #e74c3c;
+    margin-top: 0;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.sos-modal-content p {
+    color: #7f8c8d;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+#sos-form textarea {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    resize: vertical;
+    min-height: 120px;
+    margin-bottom: 1rem;
+}
+
+#sos-form textarea:focus {
+    border-color: #e74c3c;
+    outline: none;
+}
+
+.sos-urgency {
+    margin-bottom: 1.5rem;
+}
+
+.sos-urgency label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.sos-urgency select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.sos-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.sos-submit {
+    padding: 1rem 2rem;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.sos-submit:hover {
+    background: #c0392b;
+}
+
+.sos-cancel {
+    padding: 1rem 2rem;
+    background: #95a5a6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.sos-cancel:hover {
+    background: #7f8c8d;
+}
+
+/* Тёмная тема для SOS */
+body.dark-theme .sos-modal-content {
+    background: #2c3e50;
+    border-color: #e74c3c;
+}
+
+body.dark-theme .sos-modal-content h3 {
+    color: #e74c3c;
+}
+
+body.dark-theme .sos-modal-content p {
+    color: #bdc3c7;
+}
+
+body.dark-theme #sos-form textarea,
+body.dark-theme .sos-urgency select {
+    background: #34495e;
+    color: white;
+    border-color: #4a5568;
+}
+
+body.dark-theme .sos-urgency label {
+    color: #ecf0f1;
+}
+
+#up {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    padding: 10px 15px;
+    font-size: 14px;
+    background: #00509e;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+}

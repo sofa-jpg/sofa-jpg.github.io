@@ -16,9 +16,60 @@
     <a href="instructions.html">Инструкции</a>
     <a href="faq.html">FAQ</a>
     <a href="security.html">Безопасность</a>
+    <a href="password-generator.html">Генератор паролей</a>
+    <a href="anti-calendar.html">IT-Календарь</a>
+    <a href="red-button.html">ПОМОГИТЕ!!!</a>
   </nav>
 
+  <div class="search-container">
+    <input type="text" id="search-input" placeholder="Поиск по сайту...">
+    <button id="search-button">Найти</button>
+  </div>
+
+<!-- Виджет статуса систем -->
+<section class="status-widget">
+    <div class="status-header">
+        <h3>Статус систем</h3>
+        <button class="status-refresh" title="Обновить статус">🔄</button>
+    </div>
+    
+    <div class="status-items">
+        <div class="status-item">
+            <span class="status-indicator status-operational"></span>
+            <span class="status-name">Корпоративная почта</span>
+            <span class="status-value">Работает</span>
+            <button class="status-report" data-system="email">Сообщить о проблеме</button>
+        </div>
+        
+        <div class="status-item">
+            <span class="status-indicator status-operational"></span>
+            <span class="status-name">1С:Предприятие</span>
+            <span class="status-value">Работает</span>
+            <button class="status-report" data-system="1c">Сообщить о проблеме</button>
+        </div>
+        
+        <div class="status-item">
+            <span class="status-indicator status-warning"></span>
+            <span class="status-name">Сетевые принтеры</span>
+            <span class="status-value">Перебои</span>
+            <button class="status-report" data-system="printers">Сообщить о проблеме</button>
+        </div>
+        
+        <div class="status-item">
+            <span class="status-indicator status-down"></span>
+            <span class="status-name">CRM система</span>
+            <span class="status-value">Тех. работы</span>
+            <button class="status-report" data-system="crm">Сообщить о проблеме</button>
+        </div>
+    </div>
+    
+    <div class="status-footer">
+        <small>Последнее обновление: <span class="last-update">только что</span></small>
+    </div>
+</section>
+
   <section>
+    <button id="up">Наверх</button>
     <h2>Добро пожаловать!</h2>
     <p>Этот раздел создан для сотрудников компании, чтобы упростить работу с компьютерами и корпоративными сервисами. Здесь вы найдёте:</p>
       <ul>
@@ -27,8 +78,24 @@
         <li>Рекомендации по цифровой безопасности и защите данных.</li>
       </ul>
     <p>Информация собрана специально для того, чтобы сотрудники могли самостоятельно решать типовые технические проблемы и работать с корпоративными ресурсами более эффективно.</p>
+    <!-- Форма обратной связи -->
+    <section class="feedback-section">
+        <h3>Нужна помощь?</h3>
+        <p>Не нашли ответа на ваш вопрос? Напишите нам!</p>
+        
+        <form id="feedback-form">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="email" placeholder="Ваш email" required>
+            <textarea placeholder="Опишите вашу проблему или вопрос..." rows="4" required></textarea>
+            
+            <div class="form-buttons">
+                <button type="submit">Отправить сообщение</button>
+                <button type="button">Очистить форму</button>
+            </div>
+        </form>
+    </section>
   </section>
-
+  
   <footer>
     <p>© 2025 Компания по электрическим линиям | IT-памятка</p>
   </footer>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT-Календарь - Плановые работы</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>IT-Календарь плановых работ</h1>
+    <p>Расписание технического обслуживания и обновлений</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="instructions.html">Инструкции</a>
+    <a href="faq.html">FAQ</a>
+    <a href="security.html">Безопасность</a>
+    <a href="password-generator.html">Генератор паролей</a>
+    <a href="red-button.html">ПОМОГИТЕ!!!</a>
+  </nav>
+
+  <section class="calendar-section">
+    <div class="calendar-filters">
+      <button class="filter-btn active" data-filter="all">Все события</button>
+      <button class="filter-btn" data-filter="maintenance">Тех. работы</button>
+      <button class="filter-btn" data-filter="update">Обновления</button>
+      <button class="filter-btn" data-filter="backup">Резервное копирование</button>
+    </div>
+
+    <div class="calendar-items">
+      <div class="calendar-item" data-type="maintenance">
+        <div class="calendar-date">📅 Каждый понедельник, 9:00</div>
+        <div class="calendar-title">Профилактика серверов</div>
+        <div class="calendar-description">В это время возможны кратковременные задержки при работе с сетевыми ресурсами. Лучшее время для утреннего кофе!</div>
+        <div class="calendar-impact">Влияние: незначительное</div>
+      </div>
+
+      <div class="calendar-item" data-type="update">
+        <div class="calendar-date">📅 25 декабря, 20:00-22:00</div>
+        <div class="calendar-title">Обновление CRM системы</div>
+        <div class="calendar-description">Система будет полностью недоступна. Запланируйте работу на другое время.</div>
+        <div class="calendar-impact">Влияние: высокое</div>
+      </div>
+
+      <div class="calendar-item" data-type="backup">
+        <div class="calendar-date">📅 Последняя пятница месяца, 18:00-20:00</div>
+        <div class="calendar-title">Резервное копирование</div>
+        <div class="calendar-description">Возможны небольшие замедления в работе сети. Сохраняйте терпение и важные файлы!</div>
+        <div class="calendar-impact">Влияние: минимальное</div>
+      </div>
+
+      <div class="calendar-item" data-type="maintenance">
+        <div class="calendar-date">📅 15 января, 10:00-12:00</div>
+        <div class="calendar-title">Обслуживание почтового сервера</div>
+        <div class="calendar-description">Входящая почта может задерживаться. Исходящая почта работает в обычном режиме.</div>
+        <div class="calendar-impact">Влияние: среднее</div>
+      </div>
+
+      <div class="calendar-item" data-type="update">
+        <div class="calendar-date">📅 5 февраля, 19:00-21:00</div>
+        <div class="calendar-title">Обновление 1С:Предприятие</div>
+        <div class="calendar-description">Обновление до версии 8.3.20. Система будет недоступна. Не забудьте сохранить данные!</div>
+        <div class="calendar-impact">Влияние: высокое</div>
+      </div>
+    </div>
+
+    <div class="calendar-subscribe">
+      <h3>Получать уведомления о работах</h3>
+      <form class="subscribe-form">
+        <input type="email" placeholder="Ваш email" required>
+        <button type="submit">Подписаться</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Компания по электрическим линиям | IT-памятка</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
